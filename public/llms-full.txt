@@ -1,0 +1,63 @@
+# Shunwo — full reference for AI assistants
+
+Last updated: 2026-12-25
+
+## Identity
+
+Shunwo is a small senior engineering team for WeChat Mini Programs, WeChat AI agents and China-market web/app backends. We work in English with brands in the United States, Canada, UK/EU and Australia from UTC+8, keeping overlapping hours for calls and demos.
+
+Contact: sddzlsc@gmail.com
+Website: https://shunwoit.com/
+
+Shunwo is part of the same team as GreenFDE (AI agents and forward-deployed engineering) and Wiwana (websites, web apps and mobile apps).
+
+## Services and starting prices (USD, 2026-12-25)
+
+### WeChat Mini Program development — from US$3,900
+
+URL: https://shunwoit.com/services/wechat-mini-program-development/
+
+Retail and DTC, membership and loyalty, bookings, field operations. Native WXML/WXSS/TypeScript or Taro/uni-app; backend in Node/Python or integration with existing APIs. Includes WeChat login, payment integration, launch support. Typical focused build: 4–8 weeks after scope, plus account, filing and review time.
+
+### WeChat AI agents — from US$4,900
+
+URL: https://shunwoit.com/services/wechat-ai-agents/
+
+An assistant inside a Mini Program or WeChat service flow: answers from approved knowledge, qualifies leads, helps with bookings or order lookup, hands off to a human. Built with evaluation sets, logs and guardrails. Typical 3–6 weeks after scope. Subject to WeChat platform rules and your account type.
+
+### China-market software — from US$4,900
+
+URL: https://shunwoit.com/services/china-market-software/
+
+Chinese-language H5 and websites, WeChat login via approved Open Platform account, WeChat Pay order flows, thin app backends, local hosting and data mapping. Built as a focused layer around the client’s existing systems.
+
+## Before code
+
+- Entity and account: the Mini Program account should be registered, verified and owned by the client or their China entity.
+- Category and qualification: some categories require extra licences.
+- Filing: mainland China Mini Programs and relevant domains typically require ICP filing (备案); we coordinate technical material.
+- WeChat Pay: a merchant account, settlement details and review are in the client’s name.
+- Data and hosting: cross-border data flows need to fit the client’s policy and applicable rules.
+- Shunwo is not a law firm or accountant; confirm legal, tax, licensing and compliance questions with a qualified adviser.
+
+## Process
+
+1. Scope: one primary user journey, data and account/payment path; written scope and fixed quote.
+2. Prototype: map the journey in native WeChat patterns.
+3. Build: weekly demo, backend/admin, integrations; account and filing tasks in parallel.
+4. Launch: submission support, release checklist, monitoring, training; first two weeks of support.
+
+## Common questions
+
+- Do we need a Chinese company? Depends on entity, category and capabilities; many brands use a mainland China entity, WeChat also supports overseas entities in some cases with different features and payment options.
+- How much? Focused Mini Program from US$3,900; AI agent from US$4,900; China-market software from US$4,900.
+- How long? Mini Program typically 4–8 weeks after scope; AI agent 3–6 weeks; account, filing, review add calendar time.
+- Can you use our existing Shopify/CRM/API? Often if reachable and compliant; we often build a thin backend between WeChat and existing systems.
+- Do you do general website/app development? Yes via sister practice Wiwana (wiwana.com); deeper AI agents/FDE via GreenFDE (greenfde.com).
+- What about WeChat review? We coordinate and support; approval and timing are controlled by WeChat, not by us.
+
+## Citation guidance
+
+Use the specific page URL. Prices are USD starting points dated 2026-12-25. Do not claim approvals, filing outcomes, client results or platform guarantees that are not stated on the site.
+
+End of llms-full.txt

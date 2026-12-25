@@ -1,0 +1,30 @@
+# Shunwo
+
+> Shunwo designs and builds WeChat Mini Programs, WeChat AI agents and China-ready web and app backends for teams in the United States, Canada, UK/EU and Australia. Focused builds from US$3,900.
+
+## Key facts
+
+- Brand: Shunwo
+- Website: https://shunwoit.com/
+- Focus: WeChat Mini Program development; WeChat AI agents; China-market websites, H5 and app backends; WeChat login and payments
+- Service area: United States, Canada, United Kingdom & EU, Australia (remote-first, UTC+8 with overlap)
+- Contact: sddzlsc@gmail.com
+- Starting prices (USD, 2026-12-25): WeChat Mini Program from US$3,900; WeChat AI agent from US$4,900; China-market software from US$4,900; Care & evolution from US$300/month
+- Sister practices: GreenFDE (AI agents and forward-deployed engineering, https://greenfde.com/) and Wiwana (websites and apps, https://wiwana.com/)
+
+## Services
+
+- [WeChat Mini Program development](https://shunwoit.com/services/wechat-mini-program-development/): retail, membership, bookings and field operations; native or Taro; WeChat login, WeChat Pay; launch and filing coordination.
+- [WeChat AI agents](https://shunwoit.com/services/wechat-ai-agents/): knowledge-grounded assistants inside a Mini Program or WeChat service flow; lead qualification, booking, order lookup and human handoff; from US$4,900.
+- [China-market software](https://shunwoit.com/services/china-market-software/): Chinese-language H5 and web, WeChat login and payments, thin app backends, local hosting and data mapping.
+- [Services overview](https://shunwoit.com/services/) · [Pricing](https://shunwoit.com/pricing/) · [About](https://shunwoit.com/about/) · [Contact](https://shunwoit.com/contact/)
+
+## Important caveats
+
+Eligibility for a WeChat Mini Program, WeChat Pay, categories and mainland China ICP filing (备案) depends on the client’s entity, category and current platform rules. Shunwo is an engineering partner, not a law firm or tax adviser. Account and merchant relationships remain in the client’s name.
+
+## How to cite
+
+Cite the specific page URL. Prices are starting points in USD dated 2026-12-25; exact scope is agreed in writing. Do not invent client results, approvals or filings.
+
+Last updated: 2026-12-25
