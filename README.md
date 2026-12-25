@@ -22,11 +22,13 @@ npm run build   # out/
 
 ## Contact and env
 
+- Phone: +86 183 1585 2058.
+
 - Contact email: `sddzlsc@gmail.com` (change in `lib/site.ts` or `NEXT_PUBLIC_CONTACT_EMAIL`).
 - `NEXT_PUBLIC_SITE_URL` defaults to `https://shunwoit.com`.
 - Optional GA4 / Search Console / Bing verification env vars. Create a separate GA4 property for Shunwo.
 
-## Pricing assumptions (proposed 2026-12-25)
+## Pricing (confirmed 2026-12-25 by owner)
 
 WeChat Mini Program from US$3,900; WeChat AI agent from US$4,900; China-market software from US$4,900; Care from US$300/month. Edit `lib/site.ts`, pricing page and llms files if changed.
 

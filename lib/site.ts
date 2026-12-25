@@ -5,6 +5,8 @@ export const site = {
   description:
     "Shunwo designs and builds WeChat Mini Programs, WeChat AI agents and China-ready web and app backends for teams in the US, Canada, UK/EU and Australia. Focused builds from US$3,900.",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "sddzlsc@gmail.com",
+  phoneDisplay: "+86 183 1585 2058",
+  phoneHref: "tel:+8618315852058",
   markets: ["United States", "Canada", "United Kingdom & EU", "Australia"],
   updated: "2026-12-25",
 } as const;
