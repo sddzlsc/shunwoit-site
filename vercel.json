@@ -176,6 +176,41 @@
       "source": "/services/app/",
       "destination": "/services/china-market-software/",
       "permanent": true
+    },
+    {
+      "source": "/cases/:path*/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/cities/:path*/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/:path*/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/:path*/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/articles/:path*/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cooperation/:path*/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/services/miniprogram/:path*/",
+      "destination": "/services/wechat-mini-program-development/",
+      "permanent": true
     }
   ]
 }
