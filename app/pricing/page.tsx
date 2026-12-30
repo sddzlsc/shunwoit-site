@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
 import { FaqList } from "@/components/faq-list";
@@ -8,12 +9,12 @@ import { PageHero } from "@/components/page-hero";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 import type { Faq } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Pricing — WeChat Mini Programs & China-market software",
+export const metadata: Metadata = pageMetadata({
+  title: "WeChat Mini Program Pricing from US$3,900",
   description:
-    "Shunwo pricing: focused WeChat Mini Program from US$3,900, WeChat AI agent from US$4,900, China-market software from US$4,900. Fixed scope and written quote.",
-  alternates: { canonical: "/pricing/" },
-};
+    "WeChat Mini Program pricing from US$3,900, WeChat AI agents from US$4,900 and China-market software from US$4,900. Fixed scope and a written quote after a short call.",
+  path: "/pricing/",
+});
 
 const faqs: Faq[] = [
   {

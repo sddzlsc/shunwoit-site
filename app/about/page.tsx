@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
 import { JsonLd } from "@/components/json-ld";
@@ -6,12 +7,12 @@ import { PageHero } from "@/components/page-hero";
 import { breadcrumbSchema } from "@/lib/schema";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "About Shunwo",
+export const metadata: Metadata = pageMetadata({
+  title: "About the WeChat Mini Program Team",
   description:
-    "Shunwo is a small senior engineering team for WeChat Mini Programs, WeChat AI agents and China-market software, working with brands in the US, Canada, UK/EU and Australia.",
-  alternates: { canonical: "/about/" },
-};
+    "Meet Shunwo, a senior engineering team that builds WeChat Mini Programs, WeChat AI agents and China-market software for brands in the US, Canada, UK/EU and Australia.",
+  path: "/about/",
+});
 
 const beliefs = [
   ["01", "The platform is part of the design.", "Account, category, review, filing and payment rules shape the product. We plan them with you, not after the build."],

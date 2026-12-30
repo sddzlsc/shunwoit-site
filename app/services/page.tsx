@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
 import { ArrowUpRight } from "@/components/icons";
@@ -7,12 +8,12 @@ import { PageHero } from "@/components/page-hero";
 import { breadcrumbSchema } from "@/lib/schema";
 import { services } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Services — WeChat Mini Programs, WeChat AI and China software",
+export const metadata: Metadata = pageMetadata({
+  title: "WeChat Mini Program, AI Agent and China Software Services",
   description:
-    "Shunwo builds WeChat Mini Programs from US$3,900, WeChat AI agents from US$4,900 and China-ready web/app backends from US$4,900 for teams outside China.",
-  alternates: { canonical: "/services/" },
-};
+    "Compare Shunwo services: WeChat Mini Programs from US$3,900, WeChat AI agents from US$4,900 and China-ready web and app backends from US$4,900.",
+  path: "/services/",
+});
 
 export default function ServicesPage() {
   return (

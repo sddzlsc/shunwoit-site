@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { mailto, site } from "@/lib/site";
 import { ArrowRight } from "@/components/icons";
+import { WhatsAppLink } from "@/components/whatsapp";
 
 export function CtaBand({
   title = "Planning a China launch?",
@@ -22,8 +23,11 @@ export function CtaBand({
         <h2 className="cta-band-title">{title}</h2>
         <p className="cta-band-body">{body}</p>
         <div className="actions">
-          <a className="btn btn-lime btn-large" href={mailto(subject)}>
-            Email {site.email} <ArrowRight />
+          <WhatsAppLink className="btn btn-lime btn-large" placement="cta-band">
+            Chat on WhatsApp <ArrowRight />
+          </WhatsAppLink>
+          <a className="btn btn-ghost-light btn-large" href={mailto(subject)}>
+            Email {site.email}
           </a>
           <Link className="btn btn-ghost-light btn-large" href={secondaryHref}>
             {secondaryLabel}

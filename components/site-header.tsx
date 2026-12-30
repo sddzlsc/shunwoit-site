@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { navLinks, site } from "@/lib/site";
 import { ArrowUpRight, LogoMark } from "@/components/icons";
+import { WhatsAppLink } from "@/components/whatsapp";
 
 export function SiteHeader() {
   const pathname = usePathname();
@@ -66,12 +67,12 @@ export function SiteHeader() {
                 {link.label} <ArrowUpRight />
               </Link>
             ))}
-            <Link href="/ai-opportunity-sprint/" className="mobile-link">
-              AI Opportunity Sprint <ArrowUpRight />
-            </Link>
             <Link href="/contact/" className="btn btn-ink mobile-cta">
               Start a China launch
             </Link>
+            <WhatsAppLink className="btn btn-whatsapp mobile-cta" placement="mobile-nav">
+              Chat on WhatsApp
+            </WhatsAppLink>
             <p className="mobile-contact">
               {site.email}
               <br />

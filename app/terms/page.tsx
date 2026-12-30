@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/json-ld";
 import { breadcrumbSchema } from "@/lib/schema";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Terms of use",
-  description: "Terms for using the Shunwo website and information on it.",
-  alternates: { canonical: "/terms/" },
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Terms of Use",
+  description: "Terms for using the Shunwo website and the information published on it.",
+  path: "/terms/",
+});
 
 export default function TermsPage() {
   return (

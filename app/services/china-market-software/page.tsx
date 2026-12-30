@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
 import { FaqList } from "@/components/faq-list";
@@ -8,12 +9,12 @@ import { PageHero } from "@/components/page-hero";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 import type { Faq } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "China-market software development & WeChat integration",
+export const metadata: Metadata = pageMetadata({
+  title: "China-Market Software and WeChat Integration",
   description:
-    "China-ready websites, H5, app backends and WeChat integrations for global teams: WeChat login, payments, local hosting and data mapping. From US$4,900.",
-  alternates: { canonical: "/services/china-market-software/" },
-};
+    "China-market software for global teams: Chinese-language H5, websites, app backends, WeChat login and payments. From US$4,900, with a written fixed quote.",
+  path: "/services/china-market-software/",
+});
 
 const faqs: Faq[] = [
   {

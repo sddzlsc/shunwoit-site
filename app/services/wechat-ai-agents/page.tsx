@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
 import { FaqList } from "@/components/faq-list";
@@ -8,12 +9,12 @@ import { PageHero } from "@/components/page-hero";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 import type { Faq } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "WeChat AI agents & chatbot development",
+export const metadata: Metadata = pageMetadata({
+  title: "WeChat AI Agent and Chatbot Development",
   description:
-    "WeChat AI agents for customer service, lead qualification and booking inside your Mini Program or WeChat service flow. Knowledge-grounded replies, human handoff, evaluation and guardrails. From US$4,900.",
-  alternates: { canonical: "/services/wechat-ai-agents/" },
-};
+    "WeChat AI agent and chatbot development for customer service, lead qualification and booking inside a Mini Program. Human handoff and guardrails. From US$4,900.",
+  path: "/services/wechat-ai-agents/",
+});
 
 const faqs: Faq[] = [
   {

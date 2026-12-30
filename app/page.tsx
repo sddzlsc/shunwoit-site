@@ -5,15 +5,18 @@ import { FaqList } from "@/components/faq-list";
 import { ArrowRight, ArrowUpRight } from "@/components/icons";
 import { JsonLd } from "@/components/json-ld";
 import { LaunchCard } from "@/components/launch-card";
+import { WhatsAppLink } from "@/components/whatsapp";
 import { faqSchema } from "@/lib/schema";
+import { pageMetadata } from "@/lib/seo";
 import { homeFaqs, mailto, services } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: { absolute: "Shunwo — WeChat Mini Programs & China-market software" },
+export const metadata: Metadata = pageMetadata({
+  title: "WeChat Mini Program Development for Global Brands | Shunwo",
   description:
-    "Shunwo builds WeChat Mini Programs, WeChat AI agents and China-ready web and app backends for teams in the US, Canada, UK/EU and Australia. Focused builds from US$3,900.",
-  alternates: { canonical: "/" },
-};
+    "WeChat Mini Program development for teams outside China: retail, membership, booking and WeChat Pay. AI agents and China-market software too. From US$3,900.",
+  path: "/",
+  absolute: true,
+});
 
 const ticker = [
   "WeChat Mini Programs",
@@ -90,10 +93,13 @@ export default function HomePage() {
               behind them. For brands in the US, Canada, UK/EU and Australia.
             </p>
             <div className="hero-actions">
-              <a className="btn btn-ink btn-large" href={mailto("WeChat Mini Program or China launch")}>
-                Talk about a China launch <ArrowRight />
+              <WhatsAppLink className="btn btn-whatsapp btn-large" placement="hero">
+                Chat on WhatsApp <ArrowRight />
+              </WhatsAppLink>
+              <a className="btn btn-outline btn-large" href={mailto("WeChat Mini Program or China launch")}>
+                Email about a China launch
               </a>
-              <Link className="btn btn-outline btn-large" href="/services/wechat-mini-program-development/">
+              <Link className="text-link" href="/services/wechat-mini-program-development/">
                 See the WeChat service
               </Link>
             </div>
@@ -257,9 +263,9 @@ export default function HomePage() {
                   <Link className="btn btn-lime" href="/pricing/">
                     See pricing <ArrowRight />
                   </Link>
-                  <a className="btn btn-ghost-light" href={mailto("WeChat Mini Program quote")}>
-                    Ask about scope
-                  </a>
+                  <WhatsAppLink className="btn btn-ghost-light" placement="home-pricing" text="Hi Shunwo, I would like a quote for a WeChat Mini Program.">
+                    Ask about scope on WhatsApp
+                  </WhatsAppLink>
                 </div>
               </div>
               <div className="sprint-price">

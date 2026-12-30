@@ -11,6 +11,14 @@ export const site = {
   updated: "2026-12-25",
 } as const;
 
+export const whatsappBase = "https://wa.me/8618315852058?s=p";
+
+export function whatsappHref(
+  text = "Hi Shunwo, I would like to talk about a WeChat Mini Program or China launch.",
+) {
+  return `${whatsappBase}&text=${encodeURIComponent(text)}`;
+}
+
 export function mailto(subject = "WeChat Mini Program or China launch", body = "") {
   const query = new URLSearchParams({ subject });
   if (body) query.set("body", body);

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { mailto, services, site } from "@/lib/site";
 import { ArrowUpRight, LogoMark } from "@/components/icons";
+import { WhatsAppLink } from "@/components/whatsapp";
 
 export function SiteFooter() {
   return (
@@ -55,6 +56,9 @@ export function SiteFooter() {
           <div className="footer-col">
             <p className="footer-label">Start a China launch</p>
             <ul>
+              <li>
+                <WhatsAppLink placement="footer">WhatsApp {site.phoneDisplay}</WhatsAppLink>
+              </li>
               <li><a href={mailto("WeChat Mini Program or China launch")}>{site.email}</a></li>
               <li><a href={site.phoneHref}>{site.phoneDisplay}</a></li>
               <li><Link href="/contact/">What to tell us</Link></li>

@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/json-ld";
 import { breadcrumbSchema } from "@/lib/schema";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Privacy policy",
-  description: "How Shunwo handles information you send through this website.",
-  alternates: { canonical: "/privacy/" },
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Privacy Policy",
+  description: "How Shunwo handles information you send through this website, including optional analytics.",
+  path: "/privacy/",
+});
 
 export default function PrivacyPage() {
   return (

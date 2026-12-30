@@ -51,6 +51,131 @@
       ],
       "destination": "https://shunwoit.com/:path*",
       "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cases",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/:path*",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/cities",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/cities/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/cities/:path*",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/solutions",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/:path*",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/insights",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/articles/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cooperation",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/cooperation/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/cooperation/:path*",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/services/miniprogram",
+      "destination": "/services/wechat-mini-program-development/",
+      "permanent": true
+    },
+    {
+      "source": "/services/miniprogram/",
+      "destination": "/services/wechat-mini-program-development/",
+      "permanent": true
+    },
+    {
+      "source": "/services/miniprogram/:path*",
+      "destination": "/services/wechat-mini-program-development/",
+      "permanent": true
+    },
+    {
+      "source": "/services/ai-consulting",
+      "destination": "/services/wechat-ai-agents/",
+      "permanent": true
+    },
+    {
+      "source": "/services/ai-consulting/",
+      "destination": "/services/wechat-ai-agents/",
+      "permanent": true
+    },
+    {
+      "source": "/services/app",
+      "destination": "/services/china-market-software/",
+      "permanent": true
+    },
+    {
+      "source": "/services/app/",
+      "destination": "/services/china-market-software/",
+      "permanent": true
     }
   ]
 }

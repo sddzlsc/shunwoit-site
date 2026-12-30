@@ -3,15 +3,17 @@ import Link from "next/link";
 import { ArrowUpRight, CheckIcon } from "@/components/icons";
 import { JsonLd } from "@/components/json-ld";
 import { PageHero } from "@/components/page-hero";
+import { WhatsAppLink } from "@/components/whatsapp";
 import { breadcrumbSchema } from "@/lib/schema";
+import { pageMetadata } from "@/lib/seo";
 import { mailto, site } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Contact — tell us about your China launch",
+export const metadata: Metadata = pageMetadata({
+  title: "Contact Shunwo on WhatsApp or Email",
   description:
-    "Tell Shunwo what you want to sell or operate in China. Email sddzlsc@gmail.com. We reply within one business day.",
-  alternates: { canonical: "/contact/" },
-};
+    "Message Shunwo on WhatsApp or email a paragraph about your China launch. We reply within one business day with a first view on scope and the account path.",
+  path: "/contact/",
+});
 
 const brief = [
   "What you want to sell or operate in China.",
@@ -36,7 +38,7 @@ export default function ContactPage() {
         title={<>Tell us about your <em>China launch.</em></>}
         lede={
           <p>
-            The fastest way to get a useful answer is to email a paragraph about the
+            The fastest way to get a useful answer is to message us on WhatsApp or email a paragraph about the
             market, the customer journey and your entity status. We reply within one
             business day with a first view on the product and the account path.
           </p>
@@ -52,6 +54,10 @@ export default function ContactPage() {
             <p>
               <strong>Email</strong>
               <a href={emailHref} style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}>{site.email}</a>
+            </p>
+            <p>
+              <strong>WhatsApp</strong> 
+              <WhatsAppLink placement="contact-aside">{site.phoneDisplay}</WhatsAppLink>
             </p>
             <p>
               <strong>Phone</strong>{" "}
@@ -78,6 +84,9 @@ export default function ContactPage() {
               ))}
             </ul>
             <div className="actions" style={{ marginTop: "30px" }}>
+              <WhatsAppLink className="btn btn-whatsapp btn-large" placement="contact">
+                Chat on WhatsApp <ArrowUpRight />
+              </WhatsAppLink>
               <a className="btn btn-ink btn-large" href={emailHref}>
                 Email {site.email} <ArrowUpRight />
               </a>
